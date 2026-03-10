@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: Linear-Gradient(to right, #fceabb, #f8b500);
+    font-family: "segoe UI", sans-serif;
+    display: flex;
+    justify-content: Center;
+    align-items: centre;
+    height: 100vh;
+}
+
+.container {
+    padding: 20px;
+}
+
+.invitation-card {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    text-align: centre;
+    max-width: 400px;
+}
+
+.invitation-card h1 {
+    color: #d35400;
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+
+}
+
+.event-name {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #2c3e50;
+    margin: 15px 0;
+}
+
+.date-time,
+.venue,
+.message,
+.mobile no {
+    font-size: 1rem;
+    color: #555;
+    margin: 10px 0;
+}
+
+.mobile no {
+    font-weight: bold;
+    color: #c0392b;
+}
